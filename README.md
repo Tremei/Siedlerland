@@ -24,7 +24,9 @@ Kohle + Erz → Schmelzhütte → Eisen → Werkzeugschmiede (Werkzeug) bzw. Waf
 - **Jäger** jagen Wild (Rehe und Hasen ziehen durch die Wälder), **Schweinezucht** → **Metzgerei** → Fleisch
 - **Brauerei** → Bier; die Kaserne braucht pro Soldat ein Schwert **und** ein Bier
 - **Minen** essen Brot, Fisch oder Fleisch – Abwechslung macht sie 40 % schneller
-- **Geologe** findet Kohle, Erz und Gold; Vorkommen sind begrenzt und erschöpfen sich
+- **Geologen schicken** wie im Klassiker: Berg im eigenen Gebiet anklicken, der Geologe klopft das Gestein ab und stellt Schilder auf (Kohle, Eisenerz, Gold oder nichts). Vorher sind keine Erze bekannt. Erze liegen nur in einzelnen Adern – der größte Teil des Gebirges ist taubes Gestein; Vorkommen erschöpfen sich
+- **Drei Völker:** Wikinger (bauen mit viel Stein), Römer (Stein und Holz ausgeglichen), Asiaten (viel Holz) – mit eigenen Häusern, Burgen, Kleidung und Waffen
+- **Mehr Felsen** auf der Karte, damit Stein nicht zum Engpass wird
 - **Versorgungspriorität** (niedrig / normal / hoch) pro Gebäude
 
 ## Klassische Straßen (Standard)
